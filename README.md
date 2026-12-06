@@ -1,7 +1,7 @@
 # Cyber Security
 
 ## Information
-- Kittipath Inarree (Force)
+- Kittipath Inxxx (Force)
 - 68xxxxxxx0279
 - Hobbies:Playing Football , Listening Metal music
 - Interests:AI , Tech , Investment
